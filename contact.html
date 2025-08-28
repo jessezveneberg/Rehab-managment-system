@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти -  Інтернет аптека тактичних засобів</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Основні стилі для сторінки */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+header {
+    background-color: #ff6347; /* Яскравий червоний */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 26px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+header nav ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header nav ul li a:hover {
+    color: #ffeb3b; /* Жовтий колір при наведенні */
+}
+
+/* Стилі для секції контактів */
+#contact {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#contact h2 {
+    font-size: 30px;
+    color: #ff6347;
+    text-align: center;
+}
+
+#contact p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#contact form input,
+#contact form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #f9f9f9;
+}
+
+#contact form button {
+    padding: 12px 20px;
+    background-color: #ff6347;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contact form button:hover {
+    background-color: #ff4500; /* Інтенсивніший червоний при наведенні */
+}
+
+/* Стилі для футера */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Інтернет аптека тактичних засобів</h1>
+        <nav>
+            <ul>
+                <li><a href="index.php">Головна</a></li>
+                <li><a href="contact.html">Контакти</a></li>
+                <li><a href="cart_view.php">Корзина</a></li>
+                <li><a href="logout.php">Вийти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="contact">
+        <h2>Контакти</h2>
+        <p>Зв'яжіться з нами, і ми відповімо на всі ваші запитання:</p>
+        
+        <form action="submit_contact.php" method="POST">
+            <input type="text" name="name" placeholder="Ваше ім'я" required>
+            <input type="email" name="email" placeholder="Ваш email" required>
+            <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+            <button type="submit">Відправити повідомлення</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Інтернет аптека тактичних засобів</p>
+    </footer>
+</body>
+</html>
